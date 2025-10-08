@@ -1,0 +1,138 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-szing: border-box;
+    list-style-type: none;
+}
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+body{
+    background: linear-gradient(90deg, #181F39,#163563, #905B87);
+    height: 175vh;
+    margin: 15px 18%;
+}
+#header main{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: solid rgb(124, 120, 141) 1px;
+    background: linear-gradient(90deg, #3B3A4A, 344556F);
+    overflow: hidden;
+    border-radius: 15px;
+    color: white;
+}
+#header main div{
+    display: flex;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 30px;
+    gap: 20px;
+}
+#header main div img{
+    width: 40px;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7431%) hue-rotate(138deg) brightness(114%) contrast(117%);
+}
+#header main nav ul{
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+    padding-right: 20px;
+}
+#home img{
+    width: 80%;
+    border-radius: 10px;
+}
+#home figure{
+    display: flex;
+    margin-top: 30px;
+    background: linear-gradient(90deg, #39435C, #4F5A87);
+    padding: 50px;
+    border-radius: 10px;
+    color: white;
+    border: solid rgb(124, 120, 141) 1px;
+}
+#home figure figcaption h1{
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 400px;
+    padding: 10px;
+    
+}
+#home figure figcaption p{
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 13px;
+     width: 90%;
+     line-height: 20px;
+     font-weight: 100;
+     padding: 10px;
+}
+#home button{
+    padding: 10px;
+    width: 150px;
+    border-radius: 20px;
+    border: solid 1px white;
+    margin: 10px;
+    background: #5D728F;
+    cursor: pointer;
+    color: white;
+}
+#information{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    margin-top: 50px;
+}
+#information figure{
+    background: linear-gradient(90deg, #414960, #8A6998);
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#information figure div{
+    width: 50px;
+    height: 50px;
+    background: rgb(179, 179, 221);
+    border-radius: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+#information figcaption{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    text-align: center;
+    width: 95%;
+}
+#information figcaption p{
+    font-size: 11px;
+    line-height: 15px;
+    padding: 10px 0;
+    font-weight: 100;
+}
+#footerpage{
+    margin: 40px 0 0;
+    padding: 10px;
+    background: linear-gradient(90deg, #365279, #97709C);
+    border-radius: 10px;
+    color: white;
+}
+#footerpage footer{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+#footerpage main nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: solid 1px rgb(124, 120, 141);
+}
+#footerpage footer p{
+    padding: 10px;
+}
